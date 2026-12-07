@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/scorepanel.tsx","./src/data/datasets.ts","./src/domain/engine.ts","./src/domain/types.ts","./src/pages/formulapage.tsx","./src/pages/queuepage.tsx","./src/utils/export.ts"],"version":"5.9.3"}
